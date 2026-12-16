@@ -1,0 +1,42 @@
+{
+    "piece title":{
+        "id":"",
+        "value":"",
+        "type":"work"
+    },
+    "piece author":{
+        "id":"",
+        "value":"",
+        "type":"fullName"
+    },
+    "piece time":{
+        "id":"",
+        "value":"",
+        "type":"timePeriod"
+    },
+    "place covered":{
+        "id":"",
+        "value":"",
+        "type":"placeName"
+    },
+    "source title":{
+        "id":"",
+        "value":"",
+        "type":"work"
+    },
+    "source author":{
+        "id":"",
+        "value":"",
+        "type":"fullName"
+    },
+    "publication place":{
+        "id":"",
+        "value":"",
+        "type":"placeName"
+    },
+    "publication time":{
+        "id":"",
+        "value":"",
+        "type":"timePeriod"
+    }
+}
