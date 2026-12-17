@@ -54,10 +54,10 @@
           @click="copyToClipboard('Hilde De Weerdt, Hou Ieong (Brent) Ho, Sander Molenaar. COMARKUS: Contextual Annotation in X-MARKUS. 2024. comarkus.xmarkus.org');"
         />
         <v-list-item
-          subtitle="Hou Ieong (Brent) Ho. COMARKUS: Contextual Annotation in X-MARKUS. 2024. [TBA]"
+          subtitle="Hou Ieong (Brent) Ho. COMARKUS: Contextual Annotation in X-MARKUS. 2024. https://github.com/dHumanities/comarkus-release"
           title="Code"
           link
-          @click="copyToClipboard('Hou Ieong (Brent) Ho. COMARKUS: Contextual Annotation in X-MARKUS. 2024. [TBA]');"
+          @click="copyToClipboard('Hou Ieong (Brent) Ho. COMARKUS: Contextual Annotation in X-MARKUS. 2024. https://github.com/dHumanities/comarkus-release');"
         />
         <v-list-item
           subtitle="Hilde De Weerdt and Sander Molenaar. Instructions for Contextual Annotation in X-MARKUS. 2024. comarkus.xmarkus.org"

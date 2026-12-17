@@ -1,4 +1,4 @@
-# COMARKUS
+# COMARKUS: Contextual Annotation in X-MARKUS
 
 COMARKUS is a browser-based annotation workspace for classical Chinese historical
 texts. It loads MARKUS documents and event data from a local directory, supports
