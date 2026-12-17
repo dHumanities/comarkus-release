@@ -1,4 +1,4 @@
-# COMARKUS / MARKUS Vue 3
+# COMARKUS
 
 COMARKUS is a browser-based annotation workspace for classical Chinese historical
 texts. It loads MARKUS documents and event data from a local directory, supports
